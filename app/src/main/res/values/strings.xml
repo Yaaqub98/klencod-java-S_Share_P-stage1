@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S.Share.P</string>
+    <string name="send">Send</string>
+    <string name="receive">Receive</string>
+    <string name="scan_receiver_qr">Scan the receiver QR code</string>
+    <string name="confirm_send">Do you want to send this file?</string>
+    <string name="yes">Yes</string><string name="no">No</string>
+    <string name="sending">Sending file, please wait…</string>
+    <string name="receiving">Receiving file, please wait…</string>
+    <string name="send_success">File sent successfully</string>
+    <string name="receive_success">File received successfully</string>
+    <string name="scan_qr_prompt">Scan the receiver QR code</string>
+    <string name="scan_following_qr">Scan the following QR code:</string>
+    <string name="placeholder_filename">File name will appear here</string>
+    <string name="file_picker_title">Select a file or folder</string>
+    <string name="file_picker_message">Choose the file you want to send.</string>
+</resources>

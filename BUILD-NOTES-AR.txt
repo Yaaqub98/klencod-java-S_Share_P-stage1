@@ -1,0 +1,11 @@
+S.Share.P - المرحلة الأولى
+
+- تم تحويل المشروع إلى هيكل Android Gradle قياسي مع بقاء Java والواجهات الأصلية.
+- اسم التطبيق الظاهر: S.Share.P
+- تمت إضافة موارد عربية values-ar مع دعم اتجاه locale/RTL.
+- تمت إزالة الاعتماد غير المتاح com.Unbreakable.codes.Mustafacodes واستبداله بكلاس محلي يستخدم Base64 URL-safe بصورة متناظرة بين المرسل والمستقبل.
+- الاعتماديات: AndroidX AppCompat/Activity/Core، ConstraintLayout، Material، ZXing Embedded.
+
+مهم: لم يتم تشغيل بناء APK داخل هذه البيئة لعدم توفر Gradle/Android SDK. استخدم GitHub Actions من تبويب Actions لتجربة البناء. كما أن نقل الملفات الأصلي يحتاج اختباراً عملياً على جهازين؛ هذه المرحلة ليست شهادة بأن جميع مشاكل النقل قد عولجت.
+
+إعدادات البناء: AGP 8.7.3، Gradle 8.9، JDK 17، compileSdk 35، minSdk 23.

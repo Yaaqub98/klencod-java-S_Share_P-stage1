@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S.Share.P</string>
+    <string name="send">إرسال</string>
+    <string name="receive">استلام</string>
+    <string name="scan_receiver_qr">امسح رمز QR الخاص بجهاز الاستلام</string>
+    <string name="confirm_send">هل تريد إرسال هذا الملف؟</string>
+    <string name="yes">نعم</string><string name="no">لا</string>
+    <string name="sending">جارٍ إرسال الملف، يرجى الانتظار…</string>
+    <string name="receiving">جارٍ استلام الملف، يرجى الانتظار…</string>
+    <string name="send_success">تم إرسال الملف بنجاح</string>
+    <string name="receive_success">تم استلام الملف بنجاح</string>
+    <string name="scan_qr_prompt">امسح رمز QR الخاص بجهاز الاستلام</string>
+    <string name="scan_following_qr">امسح رمز QR التالي:</string>
+    <string name="placeholder_filename">سيظهر اسم الملف هنا</string>
+    <string name="file_picker_title">اختيار ملف أو مجلد</string>
+    <string name="file_picker_message">اختر الملف الذي تريد إرساله.</string>
+</resources>
